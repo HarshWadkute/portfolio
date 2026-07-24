@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, Phone, Instagram, MapPin, ExternalLink, Github } from "lucide-react";
+import { Mail, Phone, Camera, MapPin, ExternalLink, Code } from "lucide-react";
 import Image from "next/image";
 
 export default function PortfolioContent({ projects }) {
@@ -119,7 +119,7 @@ export default function PortfolioContent({ projects }) {
           <h2>Projects</h2>
           {projects.length === 0 ? (
             <div style={{ textAlign: "center", color: "#94a3b8", padding: "3rem" }}>
-              <p>No projects added yet. Add some to MongoDB!</p>
+              <p>Projects coming soon...</p>
             </div>
           ) : (
             <div className="grid-container">
@@ -139,7 +139,7 @@ export default function PortfolioContent({ projects }) {
                   </div>
                   <div style={{ display: "flex", gap: "1rem" }}>
                     {project.githubLink && (
-                      <a href={project.githubLink} target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.9rem" }}><Github size={16} /> Code</a>
+                      <a href={project.githubLink} target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.9rem" }}><Code size={16} /> Code</a>
                     )}
                     {project.liveLink && (
                       <a href={project.liveLink} target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "0.3rem", fontSize: "0.9rem", color: "var(--accent-color)" }}><ExternalLink size={16} /> Live</a>
@@ -168,7 +168,7 @@ export default function PortfolioContent({ projects }) {
               <p style={{ color: "#94a3b8" }}>9230531039</p>
             </div>
             <div className="card glass" style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "1rem", textAlign: "center" }}>
-              <div style={{ width: "60px", height: "60px", borderRadius: "50%", background: "rgba(59,130,246,0.2)", display: "flex", justifyContent: "center", alignItems: "center", color: "#60a5fa" }}><Instagram size={24} /></div>
+              <div style={{ width: "60px", height: "60px", borderRadius: "50%", background: "rgba(59,130,246,0.2)", display: "flex", justifyContent: "center", alignItems: "center", color: "#60a5fa" }}><Camera size={24} /></div>
               <h3>Instagram</h3>
               <p style={{ color: "#94a3b8" }}><a href="https://instagram.com/harsh_wadkute" target="_blank" rel="noopener noreferrer">@harsh_wadkute</a></p>
             </div>
