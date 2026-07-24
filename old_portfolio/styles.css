@@ -1,0 +1,251 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background-color: #8a56ac; /* Main background color */
+    color: white;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.welcome {
+    text-align: center;
+    background-color: #8a56ac; /* Original purple color */
+    padding: 1rem 2rem;
+    color: rgb(180,219,234);
+}
+.belgum
+{
+    background-color: #8a56ac;
+    color: #e0f7fa;
+    text-align: left;/* Original purple color */
+    padding: 1rem 2rem;
+    font-size: x-large;
+    margin-top: 2cap;
+
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-right: 1.5rem;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #e0f7fa;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4rem 2rem;
+    background-color: rgb(249, 219, 172); /* Original light blue background */
+}
+
+.intro-text {
+    max-width: 50%;
+    color: #333;
+}
+
+.intro-text h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: #333;
+}
+
+.intro-text .name {
+    color: rgb(236, 99, 45);
+    
+}
+
+.intro-photo img {
+    max-width: 300px;
+    border-radius: 60%;
+}
+
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #fff;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+/* About Section */
+.about {
+    background-color: rgb(249, 219, 172); /* Main background color */
+    color: #333;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.about h2 {
+    color: rgb(236, 99, 45); /* Secondary color */
+    transition: color 0.3s;
+}
+
+.about h2:hover {
+    color: #d85a1f; /* Hover color */
+}
+
+/* Education Section */
+.education {
+    background-color: rgb(168, 216, 192); /* Main background color */
+    color: #333;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.education h2 {
+    color: rgb(87, 104, 183); /* Secondary color */
+    transition: color 0.3s;
+}
+
+.education h2:hover {
+    color: #4957a5; /* Hover color */
+}
+/* Skills Section */
+.skills {
+    background-color: rgb(243, 199, 211); /* Main background color */
+    color: #333;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.skills h2 {
+    color: rgb(122, 103, 193); /* Secondary color */
+    transition: color 0.3s;
+}
+
+.skills h2:hover {
+    color: #7a64c1; /* Hover color */
+}
+table 
+{
+    font-size: x-large;
+    text-align: left;
+	width: 100%;
+	border-collapse: collapse;
+}
+/* Projects Section */
+.projects {
+    background-color: #e2f0cb; /* Light green color */
+    color: #333;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.projects h2 {
+    color: #8bc34a; /* Secondary color */
+    transition: color 0.3s;
+}
+
+.projects h2:hover {
+    color: #7cb342; /* Hover color */
+}
+
+/* Contact Section */
+.contact {
+    background-color: #f0e1c6; /* Light beige color */
+    color: #333;
+    padding: 2rem;
+    margin: 2rem 0;
+    text-align: center;
+    
+}
+
+.contact h2 {
+    color: #b89d6b; /* Secondary color */
+    transition: color 0.3s;
+}
+
+.contact h2:hover {
+    color: #a4875c; /* Hover color */
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.contact-item {
+    margin: 1.5rem 0;
+}
+
+.contact-item h3 {
+    font-size: 2rem;
+    color: #b89d6b;
+    margin-bottom: 0.5rem;
+}
+
+.contact-item p {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.contact-item a {
+    color: #b89d6b;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-item a:hover {
+    color: #a4875c;
+}
+
+.education {
+    padding: 2rem;
+    text-align: center;
+}
+
+.block-diagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.column {
+    flex: 1;
+    padding: 1rem;
+    margin: 0 1rem;
+    background-color: rgb(168, 216, 192);
+    color: #333;
+}
+
+.column h3 {
+    color: rgb(87, 104, 183);
+    transition: color 0.3s;
+}
+
+.column:hover h3 {
+    color: #4957a5;
+}
+.ssc{
+    text-align: left;
+}
